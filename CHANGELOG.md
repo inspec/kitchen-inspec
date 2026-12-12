@@ -9,6 +9,8 @@
 <!-- release_rollup since=3.1.0 -->
 ### Changes not yet released to rubygems.org
 
+- Allow Test Kitchen 5.x.
+
 #### Merged Pull Requests
 - CHEF-27138 - Remove SLA text from README.md [#309](https://github.com/inspec/kitchen-inspec/pull/309) ([Saburesh07](https://github.com/Saburesh07)) <!-- 3.1.1 -->
 <!-- release_rollup -->

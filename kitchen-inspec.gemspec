@@ -22,6 +22,6 @@ Gem::Specification.new do |spec|
   if ENV["CHEF_TEST_KITCHEN_ENTERPRISE"]
     spec.add_dependency "chef-test-kitchen-enterprise", ">= 1.1.4", "< 3"
   else
-    spec.add_dependency "test-kitchen", ">= 2.7", "< 5"
+    spec.add_dependency "test-kitchen", ">= 2.7", "< 6"
   end
 end
