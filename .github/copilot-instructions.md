@@ -13,7 +13,7 @@ Kitchen-InSpec is a Test Kitchen verifier plugin for Chef InSpec. It integrates 
 ### Key Components
 - **Core Class**: `Kitchen::Verifier::Inspec` - Main verifier implementation
 - **Version Module**: `Kitchen::Verifier::INSPEC_VERSION` - Version constant
-- **Dependencies**: InSpec (>= 2.2.64, < 8.0), Test Kitchen (>= 2.7, < 5), Hashie (>= 3.4, < 6.0)
+- **Dependencies**: InSpec (>= 2.2.64, < 8.0), Test Kitchen (>= 2.7, < 6), Hashie (>= 3.4, < 6.0)
 
 ## Architecture and Design Patterns
 
@@ -223,7 +223,7 @@ rake test          # Run all tests
 - **2.7+**: Minimum supported version
 - **3.0+**: Supported since v2.5.0
 - **4.x**: Current support
-- **5.x**: Upper bound (not inclusive)
+- **5.x**: Supported
 
 ## Common Patterns
 
